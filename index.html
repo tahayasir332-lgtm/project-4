@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- PRIMARY SEO TAGS -->
+    <title>Shawarma Night & Burger Point | Best Shawarma in Lahore</title>
+    <meta name="title" content="Shawarma Night & Burger Point | Official Menu & Online Order">
+    <meta name="description" content="Order the best Chicken Shawarma, Zinger Burgers, and Biryani in Lahore. Visit Shawarma Night & Burger Point in Township & Model Town. Fresh taste, best deals!">
+    <meta name="keywords" content="Shawarma Night, Burger Point Lahore, Best Shawarma Lahore, Zinger Burger Township, Biryani Model Town, Food Delivery Lahore, Shawarma Night Menu">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <meta name="author" content="Shawarma Night">
+
+    <!-- OPEN GRAPH / FACEBOOK -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shawarmanight.com/">
+    <meta property="og:title" content="Shawarma Night & Burger Point | Best Shawarma in Lahore">
+    <meta property="og:description" content="Craving for something spicy? Check out our official menu and order your favorite deals via WhatsApp!">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1561651823-34feb02250e4?q=80&w=1000&auto=format&fit=crop">
+
+    <!-- JSON-LD Structured Data (Google Schema) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Shawarma Night & Burger Point",
+      "image": "https://images.unsplash.com/photo-1561651823-34feb02250e4",
+      "@id": "",
+      "url": "https://shawarmanight.com",
+      "telephone": "+923035272073",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Haider Road, Township",
+        "addressLocality": "Lahore",
+        "addressRegion": "Punjab",
+        "postalCode": "54000",
+        "addressCountry": "PK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.4504,
+        "longitude": 74.3033
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "12:00",
+        "closes": "02:00"
+      },
+      "servesCuisine": "Fast Food, Shawarma, Pakistani",
+      "priceRange": "$$"
+    }
+    </script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root {
+            --primary: #FF4D00;
+            --primary-dark: #CC3E00;
+            --secondary: #E61E2A;
+            --foodpanda: #D70F64;
+            --facebook: #1877F2;
+            --bg-dark: #0F0F0F;
+            --bg-card: #161616;
+            --text-light: #F5F5F5;
+            --text-muted: #888888;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; outline: none; -webkit-tap-highlight-color: transparent; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg-dark); color: var(--text-light); line-height: 1.6; overflow-x: hidden; }
+        h1, h2, h3, .brand { font-family: 'Poppins', sans-serif; }
+        button, a { cursor: pointer; border: none; font-family: inherit; text-decoration: none; transition: var(--transition); }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Smooth Page Transitions */
+        .page { display: none; min-height: 100vh; padding-bottom: 80px; }
+        .page.active { display: block; animation: pageSlideIn 0.5s ease-out; }
+        
+        @keyframes pageSlideIn {
+            from { opacity: 0; transform: translateY(20px); filter: blur(5px); }
+            to { opacity: 1; transform: translateY(0); filter: blur(0); }
+        }
+
+        /* Navigation */
+        nav { position: fixed; top: 0; width: 100%; z-index: 1000; background: rgba(15, 15, 15, 0.9); backdrop-filter: blur(15px); border-bottom: 1px solid rgba(255,255,255,0.05); height: 70px; display: flex; align-items: center; }
+        .nav-content { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+        .logo { font-size: 1.4rem; font-weight: 800; color: var(--primary); display: flex; align-items: center; gap: 8px; cursor: pointer; transition: transform 0.3s ease; }
+        .logo:active { transform: scale(0.95); }
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links button { background: none; color: var(--text-muted); font-weight: 500; font-size: 1rem; position: relative; }
+        .nav-links button::after { content: ''; position: absolute; bottom: -5px; left: 0; width: 0%; height: 2px; background: var(--primary); transition: width 0.3s ease; }
+        .nav-links button:hover { color: var(--text-light); }
+        .nav-links button.active { color: var(--primary); }
+        .nav-links button.active::after { width: 100%; }
+
+        /* Hero */
+        .hero { 
+            position: relative;
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            text-align: center; 
+            gap: 30px; 
+            padding: 150px 20px 100px 20px;
+            background-image: linear-gradient(rgba(15, 15, 15, 0.7), rgba(15, 15, 15, 0.95)), url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1200&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 80vh;
+            justify-content: center;
+        }
+        .hero h1 { font-size: 4.5rem; line-height: 1.1; font-weight: 800; animation: fadeInUp 0.8s ease; text-shadow: 2px 2px 20px rgba(0,0,0,0.5); }
+        .hero h1 span { color: var(--primary); }
+        .hero p { max-width: 600px; color: #ddd; font-size: 1.2rem; animation: fadeInUp 1s ease; text-shadow: 1px 1px 10px rgba(0,0,0,0.5); }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Buttons */
+        .btn { padding: 14px 28px; border-radius: 12px; font-weight: 600; font-size: 0.95rem; display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
+        .btn:active { transform: scale(0.96); }
+        .btn-primary { background: var(--primary); color: white; box-shadow: 0 4px 15px rgba(255, 77, 0, 0.3); }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(255, 77, 0, 0.4); background: var(--primary-dark); }
+        .btn-outline { border: 1px solid rgba(255,255,255,0.3); color: white; background: rgba(0,0,0,0.3); backdrop-filter: blur(5px); }
+        .btn-wa { background: #25D366; color: white; }
+        .btn-foodpanda { background: var(--foodpanda); color: white; }
+
+        /* Menu Grid */
+        .menu-categories { display: flex; justify-content: center; gap: 10px; margin-bottom: 40px; flex-wrap: wrap; position: sticky; top: 80px; z-index: 100; background: var(--bg-dark); padding: 15px 0; }
+        .cat-btn { padding: 8px 18px; background: var(--bg-card); border-radius: 30px; color: var(--text-muted); font-size: 0.85rem; border: 1px solid rgba(255,255,255,0.05); transition: 0.3s; }
+        .cat-btn.active { background: var(--primary); color: white; transform: scale(1.05); box-shadow: 0 5px 15px rgba(255, 77, 0, 0.2); }
+
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+        .menu-card { background: var(--bg-card); padding: 20px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.03); transition: var(--transition); position: relative; overflow: hidden; }
+        .menu-card:hover { border-color: var(--primary); transform: translateY(-8px); }
+        .menu-card h3 { font-size: 1.1rem; margin-bottom: 5px; }
+        .price-row { display: flex; justify-content: space-between; align-items: center; }
+        .price { font-weight: 700; color: var(--primary); font-size: 1.1rem; }
+
+        /* Gallery */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .gallery-item { position: relative; border-radius: 20px; overflow: hidden; height: 300px; background: var(--bg-card); box-shadow: var(--shadow); }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1); }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); opacity: 0; transition: 0.3s; display: flex; align-items: flex-end; padding: 25px; }
+        .gallery-item:hover .gallery-overlay { opacity: 1; }
+
+        /* Cart Drawer */
+        .cart-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.8); display: none; z-index: 2000; backdrop-filter: blur(5px); }
+        .cart-drawer { position: fixed; top: 0; right: -400px; width: 100%; max-width: 400px; height: 100%; background: var(--bg-dark); z-index: 2001; padding: 30px; transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); border-left: 1px solid rgba(255,255,255,0.05); display: flex; flex-direction: column; }
+        .cart-drawer.active { right: 0; }
+        .cart-items { flex-grow: 1; overflow-y: auto; margin: 20px 0; }
+        .cart-item { display: flex; justify-content: space-between; margin-bottom: 15px; background: #1a1a1a; padding: 15px; border-radius: 12px; align-items: center; }
+        
+        /* Floating Contact Buttons */
+        .floating-btns { position: fixed; bottom: 30px; right: 30px; display: flex; flex-direction: column; gap: 15px; z-index: 9999; pointer-events: auto; }
+        .float-btn { 
+            width: 60px; 
+            height: 60px; 
+            border-radius: 50%; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5); 
+            text-decoration: none;
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+        }
+        .float-btn:hover { transform: scale(1.1) translateY(-5px); }
+        .float-btn:active { transform: scale(0.9); }
+        .float-btn i { width: 28px; height: 28px; }
+
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 2.5rem; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <div class="logo" onclick="showPage('home')"><i data-lucide="flame"></i><span>SHAWARMA NIGHT</span></div>
+            <div class="nav-links">
+                <button class="nav-btn active" onclick="showPage('home')">Home</button>
+                <button class="nav-btn" onclick="showPage('menu')">Menu</button>
+                <button class="nav-btn" onclick="showPage('deals')">Deals</button>
+                <button class="nav-btn" onclick="scrollToId('gallery')">Gallery</button>
+                <button class="nav-btn" onclick="scrollToId('contact')">Contact</button>
+            </div>
+            <div class="nav-actions">
+                <button class="cart-trigger" id="cartOpen" style="background:none; color:white; position:relative; padding: 10px;">
+                    <i data-lucide="shopping-cart"></i>
+                    <span id="cartCount" style="position:absolute; top:0px; right:0px; background:var(--primary); font-size:0.7rem; padding:2px 6px; border-radius:10px; font-weight: bold;">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <main id="homePage" class="page active">
+        <article class="hero">
+            <h1>Lahore Ki Behtareen<br><span>Shawarma Night</span></h1>
+            <p>Fresh Chicken aur Secret Sauces ka wo zaiqa jo aap bhool nahi payenge. Township aur Model Town mein Lahore ki sabse behtareen fast food service.</p>
+            <div class="cta-group">
+                <button class="btn btn-primary" onclick="showPage('menu')">Order Now</button>
+                <a href="https://www.foodpanda.pk/restaurant/gdwp/shawarma-night-pizza-and-fast-food" target="_blank" class="btn btn-foodpanda">
+                    <i data-lucide="shopping-bag"></i> Foodpanda
+                </a>
+            </div>
+        </article>
+
+        <div class="container">
+            <!-- Gallery Section -->
+            <section class="gallery-section" id="gallery" style="padding: 100px 0;">
+                <div class="section-header" style="text-align: center; margin-bottom: 50px;">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 10px;">Our Food Gallery</h2>
+                    <p style="color: var(--text-muted);">Fresh ingredients, cooked with passion.</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="image_cdec98.png" alt="Delicious Sandwich" onerror="this.src='https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=500&auto=format&fit=crop'">
+                        <div class="gallery-overlay">
+                            <div>
+                                <h4 style="font-size:1.2rem;">Special Club Sandwich</h4>
+                                <p style="font-size:0.85rem; color:#ccc;">Layered with fresh chicken and egg.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image_cdec96.png" alt="Fresh Pizza" onerror="this.src='https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=500&auto=format&fit=crop'">
+                        <div class="gallery-overlay">
+                            <div>
+                                <h4 style="font-size:1.2rem;">Oven Fresh Pizza</h4>
+                                <p style="font-size:0.85rem; color:#ccc;">Loaded with cheese and toppings.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image_cdec1a.png" alt="Chicken Wrap" onerror="this.src='https://images.unsplash.com/photo-1626700051175-6818013e1d4f?q=80&w=500&auto=format&fit=crop'">
+                        <div class="gallery-overlay">
+                            <div>
+                                <h4 style="font-size:1.2rem;">Signature Tortilla Wrap</h4>
+                                <p style="font-size:0.85rem; color:#ccc;">Juicy grilled chicken wrapped in flavor.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section id="contact" style="padding: 80px 0; border-top: 1px solid rgba(255,255,255,0.05);">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+                    <div style="background: var(--bg-card); padding: 40px; border-radius: 20px;">
+                        <i data-lucide="map-pin" color="#FF4D00"></i>
+                        <h3 style="margin: 15px 0;">Township Branch</h3>
+                        <p style="color:var(--text-muted);">Haider Road, Township, Lahore.</p>
+                    </div>
+                    <div style="background: var(--bg-card); padding: 40px; border-radius: 20px;">
+                        <i data-lucide="map-pin" color="#FF4D00"></i>
+                        <h3 style="margin: 15px 0;">Model Town Branch</h3>
+                        <p style="color:var(--text-muted);">Link Road, Model Town, Lahore.</p>
+                    </div>
+                    <div style="background: var(--bg-card); padding: 40px; border-radius: 20px;">
+                        <i data-lucide="phone" color="#FF4D00"></i>
+                        <h3 style="margin: 15px 0;">Order Numbers</h3>
+                        <p style="color:var(--text-muted);">0303-5272073<br>0300-8811283</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- MENU PAGE -->
+    <main id="menuPage" class="page">
+        <div class="container" style="padding-top: 100px;">
+            <div class="menu-categories" id="catFilter">
+                <button class="cat-btn active" onclick="renderMenu('all', this)">All Items</button>
+                <button class="cat-btn" onclick="renderMenu('shawarma', this)">Shawarma</button>
+                <button class="cat-btn" onclick="renderMenu('burgers', this)">Burgers</button>
+                <button class="cat-btn" onclick="renderMenu('tortilla', this)">Tortilla</button>
+                <button class="cat-btn" onclick="renderMenu('rolls', this)">Paratha Rolls</button>
+                <button class="cat-btn" onclick="renderMenu('sandwiches', this)">Sandwiches</button>
+                <button class="cat-btn" onclick="renderMenu('pasta', this)">Pasta</button>
+                <button class="cat-btn" onclick="renderMenu('fries', this)">Fries</button>
+                <button class="cat-btn" onclick="renderMenu('deepfried', this)">Deep Fried</button>
+                <button class="cat-btn" onclick="renderMenu('platters', this)">Platters</button>
+                <button class="cat-btn" onclick="renderMenu('biryani', this)">Biryani</button>
+            </div>
+            <div class="menu-grid" id="menuDisplay"></div>
+        </div>
+    </main>
+
+    <!-- DEALS PAGE -->
+    <main id="dealsPage" class="page">
+        <div class="container" style="padding-top: 100px; text-align: center;">
+            <h2 style="margin-bottom: 40px;">Special Hot Deals</h2>
+            <div class="menu-grid" id="dealsDisplay"></div>
+        </div>
+    </main>
+
+    <!-- Cart -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+            <h3>Your Cart</h3>
+            <button id="cartClose" style="background:none; color:white;"><i data-lucide="x"></i></button>
+        </div>
+        <div class="cart-items" id="cartItemsList"></div>
+        <div style="border-top:1px solid rgba(255,255,255,0.1); padding-top:20px;">
+            <div style="display:flex; justify-content:space-between; font-weight:700; font-size:1.2rem; margin-bottom:20px;">
+                <span>Total:</span><span id="cartTotal">Rs 0</span>
+            </div>
+            <button class="btn btn-wa" style="width:100%" id="confirmOrder"><i data-lucide="message-circle"></i> Order via WhatsApp</button>
+        </div>
+    </div>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-btns">
+        <a href="https://wa.me/923035272073" target="_blank" class="float-btn" style="background:#25D366; color:white;" aria-label="WhatsApp Us">
+            <i data-lucide="message-circle"></i>
+        </a>
+        <a href="tel:+923035272073" class="float-btn" style="background:var(--primary); color:white;" aria-label="Call Us">
+            <i data-lucide="phone"></i>
+        </a>
+    </div>
+
+    <script>
+        const menuData = [
+            // SHAWARMA
+            { name: "Shawarma Night (Special)", cat: "shawarma", price: 380, desc: "Olives + Jalapenos + Fries." },
+            { name: "Chicken Shawarma", cat: "shawarma", price: 280, desc: "Classic Lahori style." },
+            { name: "Chicken Cheese Shawarma", cat: "shawarma", price: 340, desc: "Loaded with melted cheese." },
+            { name: "Pocket Shawarma", cat: "shawarma", price: 300, desc: "Deliciously packed pita." },
+            { name: "BBQ Shawarma", cat: "shawarma", price: 330, desc: "Smoky BBQ flavor." },
+            { name: "Crispy Zinger Shawarma", cat: "shawarma", price: 350, desc: "Crunchy zinger chunks." },
+
+            // TORTILLA WRAPS
+            { name: "Small Wrap", cat: "tortilla", price: 370, desc: "Tortilla wrap filled with chicken." },
+            { name: "Large Wrap", cat: "tortilla", price: 500, desc: "Extra filling tortilla wrap." },
+            { name: "Crispy Zinger Wrap", cat: "tortilla", price: 480, desc: "Zinger chicken in tortilla." },
+
+            // PARATHA ROLLS
+            { name: "Chicken Paratha Roll", cat: "rolls", price: 300, desc: "Traditional chicken roll." },
+            { name: "Twister Roll", cat: "rolls", price: 350, desc: "Crispy chicken with sauces." },
+            { name: "Supreme Chicken Paratha", cat: "rolls", price: 350, desc: "Special chicken filling." },
+            { name: "Supreme Twister Roll", cat: "rolls", price: 400, desc: "Extra crispy supreme roll." },
+            { name: "BBQ Paratha Roll", cat: "rolls", price: 380, desc: "Smoky BBQ chicken roll." },
+
+            // BURGERS
+            { name: "Zinger Burger", cat: "burgers", price: 370, desc: "Signature crispy chicken." },
+            { name: "Crispy Patty Burger", cat: "burgers", price: 250, desc: "Juicy crispy chicken patty." },
+            { name: "Chicken Chapli Burger", cat: "burgers", price: 250, desc: "Desi style chapli kebab." },
+            { name: "Double Decker (Double Zinger)", cat: "burgers", price: 690, desc: "Two zinger patties." },
+            { name: "Tower Burger (Patty+Zinger)", cat: "burgers", price: 590, desc: "Mix of patty and zinger." },
+            { name: "Chicken Burger + Fries", cat: "burgers", price: 300, desc: "Chicken burger served with fries." },
+            { name: "Double Anda Chicken Burger", cat: "burgers", price: 350, desc: "Egg and chicken combination." },
+            { name: "Shami Burger", cat: "burgers", price: 140, desc: "Classic shami patty." },
+            { name: "Double Anda Shami Burger", cat: "burgers", price: 180, desc: "Egg and Shami patty." },
+
+            // GRILL BURGERS
+            { name: "Beef Grill Burger", cat: "burgers", price: 460, desc: "Juicy grilled beef." },
+            { name: "Chicken Grill Burger", cat: "burgers", price: 400, desc: "Perfectly grilled chicken." },
+            { name: "Beef Wehshi (Double Patty)", cat: "burgers", price: 850, desc: "Extra heavy beef grill." },
+            { name: "Chicken Wehshi (Double Patty)", cat: "burgers", price: 750, desc: "Extra heavy chicken grill." },
+            { name: "Signature Beef", cat: "burgers", price: 460, desc: "Chef special beef burger." },
+            { name: "Signature Chicken", cat: "burgers", price: 400, desc: "Chef special chicken burger." },
+
+            // SANDWICHES
+            { name: "Tikka Sandwich", cat: "sandwiches", price: 400, desc: "Spicy tikka flavor." },
+            { name: "Grill Sandwich", cat: "sandwiches", price: 450, desc: "Grilled to perfection." },
+            { name: "Club Sandwich", cat: "sandwiches", price: 380, desc: "Three layered classic." },
+
+            // FRIES
+            { name: "Half Fries", cat: "fries", price: 160, desc: "Regular side." },
+            { name: "Full Fries", cat: "fries", price: 250, desc: "Large portion." },
+            { name: "Loaded Fries", cat: "fries", price: 450, desc: "Cheese + Sauces + Chicken." },
+            { name: "Cheese Fries", cat: "fries", price: 350, desc: "Drizzled with cheese." },
+            { name: "Masala Half Fries", cat: "fries", price: 200, desc: "Spicy flavor." },
+            { name: "Masala Full Fries", cat: "fries", price: 290, desc: "Extra spicy portion." },
+
+            // DEEP FRIED
+            { name: "Hot Wings (10 Pcs)", cat: "deepfried", price: 600, desc: "Crispy fried wings." },
+            { name: "Hot Wings (5 Pcs)", cat: "deepfried", price: 330, desc: "Quick snack wings." },
+            { name: "Nuggets (10 Pcs)", cat: "deepfried", price: 600, desc: "Golden fried nuggets." },
+            { name: "Nuggets (5 Pcs)", cat: "deepfried", price: 330, desc: "Kids favorite snack." },
+
+            // PLATTERS & PASTA
+            { name: "Chicken Platter", cat: "platters", price: 520, desc: "Grilled chicken with sides." },
+            { name: "Zinger Platter", cat: "platters", price: 560, desc: "Crispy zinger with sides." },
+            { name: "SN Special Platter", cat: "platters", price: 650, desc: "Olives + Cheese + Pickles." },
+            { name: "Alfredo Pasta", cat: "pasta", price: 650, desc: "Creamy with Grill Chicken." },
+            { name: "Spicy and Creamy Pasta", cat: "pasta", price: 550, desc: "Rich and spicy sauce." },
+
+            // BIRYANI
+            { name: "Full Biryani", cat: "biryani", price: 480, desc: "Special Karachi Biryani." },
+            { name: "Half Biryani", cat: "biryani", price: 260, desc: "Small portion biryani." },
+
+            // DEALS
+            { name: "Zinger Burger + Meal", price: 500, desc: "Zinger + Fries + 345ml Drink.", isDeal: true },
+            { name: "Crispy Patty + Meal", price: 380, desc: "Patty Burger + Fries + Drink.", isDeal: true },
+            { name: "Beef Grill Burger + Meal", price: 590, desc: "Beef Grill + Fries + Drink.", isDeal: true },
+            { name: "Chicken Grill Burger + Meal", price: 530, desc: "Chicken Grill + Fries + Drink.", isDeal: true },
+            { name: "10 Hot Wings + Meal", price: 730, desc: "10 Wings + Fries + Drink.", isDeal: true },
+            { name: "10 Nuggets + Meal", price: 730, desc: "10 Nuggets + Fries + Drink.", isDeal: true },
+            { name: "Full Combo Biryani", price: 600, desc: "Raita, Salad, 345ml Drink.", isDeal: true },
+            { name: "Half Combo Biryani", price: 350, desc: "Raita, Salad, 345ml Drink.", isDeal: true }
+        ];
+
+        let cart = [];
+
+        function showPage(id) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+            
+            const targetPage = document.getElementById(id + 'Page');
+            if(targetPage) targetPage.classList.add('active');
+            
+            document.querySelectorAll('.nav-btn').forEach(b => {
+                if(b.innerText.toLowerCase() === id) b.classList.add('active');
+            });
+
+            window.scrollTo({top: 0, behavior: 'smooth'});
+            if(id === 'menu' || id === 'deals') renderMenu();
+        }
+
+        function scrollToId(id) {
+            showPage('home');
+            setTimeout(() => {
+                const el = document.getElementById(id);
+                if(el) {
+                    const offset = el.getBoundingClientRect().top + window.pageYOffset - 80;
+                    window.scrollTo({top: offset, behavior:'smooth'});
+                }
+            }, 100);
+        }
+
+        function renderMenu(cat = 'all', btn = null) {
+            if(btn) {
+                document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            }
+
+            const menu = document.getElementById('menuDisplay');
+            const deals = document.getElementById('dealsDisplay');
+            
+            if (menu) menu.innerHTML = ''; 
+            if (deals) deals.innerHTML = '';
+
+            menuData.forEach(item => {
+                const html = `
+                    <div class="menu-card">
+                        <h3>${item.name}</h3>
+                        <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:15px;">${item.desc || ''}</p>
+                        <div class="price-row">
+                            <span class="price">Rs ${item.price}</span>
+                            <button class="btn btn-primary" style="padding: 8px 15px;" onclick="addToCart('${item.name}', ${item.price})">Add</button>
+                        </div>
+                    </div>
+                `;
+                if (item.isDeal) { if(deals) deals.innerHTML += html; }
+                else if (cat === 'all' || item.cat === cat) { if(menu) menu.innerHTML += html; }
+            });
+        }
+
+        function addToCart(name, price) {
+            const item = cart.find(i => i.name === name);
+            if (item) item.qty++;
+            else cart.push({name, price, qty: 1});
+            updateCart();
+            
+            const btn = event.target;
+            const originalText = btn.innerText;
+            btn.innerText = 'Added!';
+            setTimeout(() => btn.innerText = originalText, 1000);
+        }
+
+        function updateCart() {
+            const list = document.getElementById('cartItemsList');
+            const totalEl = document.getElementById('cartTotal');
+            const countEl = document.getElementById('cartCount');
+            list.innerHTML = '';
+            let total = 0; let count = 0;
+
+            cart.forEach(item => {
+                total += (item.price * item.qty);
+                count += item.qty;
+                list.innerHTML += `
+                    <div class="cart-item">
+                        <div>
+                            <div style="font-weight:600;">${item.name}</div>
+                            <div style="font-size:0.8rem; color:var(--text-muted);">Rs ${item.price} x ${item.qty}</div>
+                        </div>
+                        <div style="font-weight:700; color:var(--primary);">Rs ${item.price * item.qty}</div>
+                    </div>
+                `;
+            });
+            totalEl.innerText = `Rs ${total}`;
+            countEl.innerText = count;
+        }
+
+        document.getElementById('cartOpen').onclick = () => {
+            document.getElementById('cartDrawer').classList.add('active');
+            document.getElementById('cartOverlay').style.display = 'block';
+        };
+        
+        document.getElementById('cartClose').onclick = document.getElementById('cartOverlay').onclick = () => {
+            document.getElementById('cartDrawer').classList.remove('active');
+            document.getElementById('cartOverlay').style.display = 'none';
+        };
+
+        document.getElementById('confirmOrder').onclick = () => {
+            if (cart.length === 0) return;
+            let msg = "*New Order from Website*\n\n";
+            cart.forEach(i => msg += `• ${i.name} (Qty: ${i.qty}) - Rs ${i.price * i.qty}\n`);
+            msg += `\n*Total Amount: Rs ${document.getElementById('cartTotal').innerText.replace('Rs ', '')}*`;
+            window.open(`https://wa.me/923035272073?text=${encodeURIComponent(msg)}`);
+        };
+
+        window.onload = () => { 
+            lucide.createIcons(); 
+            renderMenu(); 
+        };
+    </script>
+</body>
+</html>
